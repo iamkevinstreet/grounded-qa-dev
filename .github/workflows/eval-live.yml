@@ -5,10 +5,14 @@
 ########################################################################
 # Author:            Kevin Street
 # Created on:        2026-10-29
-# Last modified on:  2026-11-27
+# Last modified on:  2026-12-06
 #
 # Runs by hand: retrieval in all three modes, the answer evaluation
 # against a real model, then its figures, CSV files and index.
+#
+# Every job checks the permitted hours first, and does not start when it
+# could still be running on a weekday between 7:00 AM and 5:00 PM in
+# Chicago.
 
 name: eval-live
 
@@ -77,6 +81,10 @@ jobs:
       SPANS_PUBLIC: ${{ inputs.public_traces }}
       EVAL_JUDGE: ${{ inputs.judge }}
     steps:
+      - uses: iamkevinstreet/utils/hours@e952d0f4140e05a131fabb2583c5ce272373012f  # v0.8.3
+        with:
+          minutes: 60
+
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
