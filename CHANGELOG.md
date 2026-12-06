@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- **The toolkit, v0.6.2 to v0.8.4.** Every `kds-*` package moves to utils v0.8.4, and the three
+  checks the workflows take from it (hours, licences, sign-offs) move with them, so the project
+  pins one commit of the toolkit. Nothing in this project's code changes for it, and no other
+  locked package moves. The code standard now also checks the workflows for the hours rule.
 - **The sources' notices.** `data/sources/README.md` now records what comes with the 22 fact sheets:
   the Department of Labor's notice on its own material (generally in the public domain, credit
   welcome, no implied affiliation or endorsement, seals and logos not free to use, others' items

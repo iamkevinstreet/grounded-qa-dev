@@ -81,7 +81,7 @@ jobs:
       SPANS_PUBLIC: ${{ inputs.public_traces }}
       EVAL_JUDGE: ${{ inputs.judge }}
     steps:
-      - uses: iamkevinstreet/utils/hours@e952d0f4140e05a131fabb2583c5ce272373012f  # v0.8.3
+      - uses: iamkevinstreet/utils/hours@1dfd621b9d800ad619d9332540b71a3719955ef0  # v0.8.4
         with:
           minutes: 60
 
