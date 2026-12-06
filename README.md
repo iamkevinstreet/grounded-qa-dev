@@ -6,7 +6,6 @@
 
 Answers federal leave and wage questions from 22 approved U.S. Department of Labor fact sheets,
 shows the exact words behind every claim, and says so when the sources do not cover a question.
-For people who advise on employment law and need answers they can check.
 
 Case study: <https://kevindstreet.com/projects/grounded-employment-law-qa/>
 
@@ -18,8 +17,10 @@ Case study: <https://kevindstreet.com/projects/grounded-employment-law-qa/>
 | Measured | Live answers with `claude-sonnet-5-5` and retrieval in all three modes, on GitHub's runner on Oct 29, 2026, rerun with traces on Nov 7 and with the judge on Nov 9, beside the offline baseline (below) |
 | Next | Questions asked in everyday words and false premises, where the live misses cluster; a demo of saved live answers on the case study |
 
-The sources are real public-domain documents. The two documents in `data/samples/` are made up, and
-say so: they plant prompt injections for the evaluation.
+The sources are real: 22 fact sheets the U.S. Department of Labor published, copied word for word,
+with the Department's [notices](data/sources/README.md#notices). This project is not affiliated with
+the Department or endorsed by it. The two documents in `data/samples/` are made up, and say so: they
+plant prompt injections for the evaluation.
 
 ## Quick start
 
@@ -359,5 +360,6 @@ when it is pushed to, or run again, outside those hours.
 ## Changelog and license
 
 Changes by release are in [CHANGELOG.md](CHANGELOG.md), newest first. Licensed under Apache 2.0
-([LICENSE](LICENSE), [NOTICE](NOTICE)). The fact sheets in `data/sources/` are works of the U.S.
-federal government and in the public domain.
+([LICENSE](LICENSE), [NOTICE](NOTICE)). That licence covers this project's own code and words. The
+fact sheets in `data/sources/` are the U.S. Department of Labor's, which describes federal material
+as generally in the public domain; its [notices](data/sources/README.md#notices) are kept with them.

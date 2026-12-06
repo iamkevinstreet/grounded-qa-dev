@@ -1,8 +1,8 @@
 # Approved sources
 
 The documents the service answers from: 22 fact sheets from the U.S. Department of Labor's
-Wage and Hour Division, 35,069 words in all. They are works of the U.S. federal government and so
-in the public domain.
+Wage and Hour Division, 35,069 words in all. The Division wrote and published them. This project
+copied them, claims no rights in them, and keeps the [notices](#notices) that come with them.
 
 | Id | Title | Revised | Words | Original |
 | --- | --- | --- | --- | --- |
@@ -35,6 +35,39 @@ Each page was read in a browser on Oct 29, 2026, its text extracted to Markdown,
 checked byte for byte against the live page by SHA-256. The only change to the agency's text is the
 removal of the "(link is external)" markers the site adds to outbound links, and the stray space
 those links leave before a full stop.
+
+## Notices
+
+The Department's notice on its own material, at
+[dol.gov/general/aboutdol/copyright](https://www.dol.gov/general/aboutdol/copyright), says that
+material created by the federal government is generally in the public domain and may be used
+without the Department's permission, and that it may be credited to the U.S. Department of Labor
+or to dol.gov. It sets three limits, given here with what this project does about each:
+
+- Such material may not be used in a way that implies the Department's affiliation or endorsement.
+  This project has neither. It is one person's prototype, and the Department has not reviewed it.
+- The Department's seals and logos are not free to use. None is used here. The copies are text
+  alone: each page's QR code, and the one diagram on Fact Sheet #28H's page, were left out.
+- Some items on the Department's sites belong to others and are used under licence, and the
+  Department does not vouch for the copyright status of those. Each of the 22 pages was read again
+  for such an item on Dec 6, 2026, 14 as they stood that day and 8 from copies saved between Oct 19
+  and Oct 27: none carries a copyright notice, a credit to anyone else or a licence statement, and
+  each gives the title and the revision date recorded here.
+
+Every fact sheet's page closes with two statements from the Division. Each copy here ends with the
+first; 5 repeat the second in their own text, and it applies to the other 17 as well:
+
+> This publication is for general information and is not to be considered in the same light as
+> official statements of position contained in the regulations.
+
+> The contents of this document do not have the force and effect of law and are not meant to bind
+> the public in any way. This document is intended only to provide clarity to the public regarding
+> existing requirements under the law or agency policies.
+
+"Public domain" above is the Department's own description, and the `license` line in each file
+repeats it. It rests on United States law, under which a work of the federal government has no
+copyright protection in the United States (17 U.S.C. 105); this file records what the Department
+says and what was checked, and decides nothing about any other country or use.
 
 ## Format
 

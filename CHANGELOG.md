@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- **The sources' notices.** `data/sources/README.md` now records what comes with the 22 fact sheets:
+  the Department of Labor's notice on its own material (generally in the public domain, credit
+  welcome, no implied affiliation or endorsement, seals and logos not free to use, others' items
+  not vouched for) and the two statements that close every fact sheet's page, the second of which
+  17 of the copies do not repeat in their own text. Each page was read again on Dec 6, 2026: none
+  carries a copyright notice, a credit to anyone else or a licence statement, and every title and
+  revision date matches. The READMEs say the Department wrote the fact sheets and has no part in
+  this project, where they said "public domain" flatly, and the opening no longer names who the
+  project is for.
 - **Permitted hours.** Every workflow job starts with the toolkit's hours check (utils v0.8.3) and
   has a timeout, so nothing starts when it could still be running on a weekday between 7:00 AM and
   5:00 PM in Chicago. Dependabot's weekly updates open on Saturday at 6:00 AM, Chicago time.

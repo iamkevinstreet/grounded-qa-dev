@@ -12,8 +12,9 @@ Everything the service reads and the evaluation scores against. The paths are se
 | `export/` | `runs.csv`, `questions.csv` and `citations.csv`, for Tableau (below) | yes, generated |
 | `generated/` | The audit log database and other files the service writes as it runs | no (ignored) |
 
-Nothing here is personal data. The sources are public-domain government publications; the samples
-are made up and say so in their first lines.
+Nothing here is personal data. The sources are U.S. Department of Labor publications, kept with the
+Department's [notices](sources/README.md#notices); the samples are made up and say so in their first
+lines.
 
 ## The evaluation cases
 
