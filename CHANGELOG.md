@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- **The toolkit, v0.6.2 to v0.8.4.** Every `kds-*` package moves to utils v0.8.4, and the three
+- **The toolkit, v0.6.2 to v0.8.5.** Every `kds-*` package moves to utils v0.8.5, and the three
   checks the workflows take from it (hours, licences, sign-offs) move with them, so the project
   pins one commit of the toolkit. Nothing in this project's code changes for it, and no other
   locked package moves. The code standard now also checks the workflows for the hours rule.
